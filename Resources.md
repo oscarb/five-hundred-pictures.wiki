@@ -22,3 +22,7 @@
 
 ### JSON parsing
 * [square/moshi: A modern JSON library for Android and Java.](https://github.com/square/moshi)
+
+## Keep API key out of version control
+* [Hiding API Keys with Gradle — The Coding Cactus](http://samwolfand.com/blog/2016/5/6/hiding-api-keys-with-gradle)
+* [Hiding Secrets in Android Apps](https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/)
