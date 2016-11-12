@@ -3,3 +3,22 @@
 
 ## Third-party libraries
 * [arimorty/floatingsearchview: A search view that implements a floating search bar also known as persistent search](https://github.com/arimorty/floatingsearchview)
+
+## 500px API
+* [500px/api-documentation: This is the 500px API documentation.](https://github.com/500px/api-documentation)
+* [api-documentation/API Tutorials.md at master · 500px/api-documentation](https://github.com/500px/api-documentation/blob/master/examples/iOS/API%20Tutorials.md)
+* [500px API Console | Learn, test, and debug the 500px API](https://apigee.com/vova/embed/console/api500px)
+* [api-documentation/GET_photos_search.md at master · 500px/api-documentation](https://github.com/500px/api-documentation/blob/master/endpoints/photo/GET_photos_search.md)
+* [500px/greedo-layout-for-android: Full aspect ratio grid LayoutManager for Android's RecyclerView](https://github.com/500px/greedo-layout-for-android)
+
+
+## RetroFit 
+* [Retrofit](https://square.github.io/retrofit/)
+
+### Guides
+* [Using Retrofit 2.0 as REST client - Tutorial](http://www.vogella.com/tutorials/Retrofit/article.html)
+* [Consuming APIs with Retrofit | CodePath Android Cliffnotes](https://guides.codepath.com/android/Consuming-APIs-with-Retrofit)
+* [Retrofit — Getting Started and Create an Android Client](https://futurestud.io/tutorials/retrofit-getting-started-and-android-client)
+
+### JSON parsing
+* [square/moshi: A modern JSON library for Android and Java.](https://github.com/square/moshi)
