@@ -28,6 +28,9 @@
 * [Hiding Secrets in Android Apps](https://rammic.github.io/2015/07/28/hiding-secrets-in-android-apps/)
 
 ## Data-binding
+* [Data Binding Library | Android Developers](https://developer.android.com/topic/libraries/data-binding/index.html)
 
 ### RecyclerView
 * [Android: Databinding and RecyclerView](https://newfivefour.com/android-databinding-recyclerview.html)
+* [Using Data Binding API in RecyclerView - Mutual Mobile](https://mutualmobile.com/posts/using-data-binding-api-in-recyclerview)
+* [Android Data Binding in RecyclerView — IT daily blog, news, magazine, technologies](http://developers-club.com/posts/267735/)
