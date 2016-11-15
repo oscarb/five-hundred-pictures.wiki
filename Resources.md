@@ -34,3 +34,10 @@
 * [Android: Databinding and RecyclerView](https://newfivefour.com/android-databinding-recyclerview.html)
 * [Using Data Binding API in RecyclerView - Mutual Mobile](https://mutualmobile.com/posts/using-data-binding-api-in-recyclerview)
 * [Android Data Binding in RecyclerView — IT daily blog, news, magazine, technologies](http://developers-club.com/posts/267735/)
+
+## Transparent status bar
+* [Hiding the Status Bar | Android Developers](https://developer.android.com/training/system-ui/status.html)
+* [Using Immersive Full-Screen Mode | Android Developers](https://developer.android.com/training/system-ui/immersive.html)
+* [Android and the transparent status bar | Raffaeu's blog](http://blog.raffaeu.com/archive/2015/04/11/android-and-the-transparent-status-bar.aspx)
+* [Android transparent status bar and actionbar - Stack Overflow](http://stackoverflow.com/questions/29907615/android-transparent-status-bar-and-actionbar)
+* [android - Lollipop : draw behind statusBar with its color set to transparent - Stack Overflow](http://stackoverflow.com/questions/27856603/lollipop-draw-behind-statusbar-with-its-color-set-to-transparent)
