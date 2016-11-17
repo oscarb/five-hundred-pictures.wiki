@@ -41,3 +41,8 @@
 * [Android and the transparent status bar | Raffaeu's blog](http://blog.raffaeu.com/archive/2015/04/11/android-and-the-transparent-status-bar.aspx)
 * [Android transparent status bar and actionbar - Stack Overflow](http://stackoverflow.com/questions/29907615/android-transparent-status-bar-and-actionbar)
 * [android - Lollipop : draw behind statusBar with its color set to transparent - Stack Overflow](http://stackoverflow.com/questions/27856603/lollipop-draw-behind-statusbar-with-its-color-set-to-transparent)
+
+## Proguard issues
+* [java - Proguard config to use retrofit Retrofit - Stack Overflow](http://stackoverflow.com/questions/30805713/proguard-config-to-use-retrofit-retrofit)
+* [android - Proguard shrinking causes Null Pointer Exception - Stack Overflow](http://stackoverflow.com/questions/29666634/proguard-shrinking-causes-null-pointer-exception)
+* [android - Retrofit2 proguard remove param - Stack Overflow](http://stackoverflow.com/questions/35672922/retrofit2-proguard-remove-param)
